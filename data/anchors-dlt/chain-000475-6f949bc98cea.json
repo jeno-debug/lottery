@@ -1,0 +1,8 @@
+{
+  "chain_digest": "59320f3a33706bc38d907705e9580cb96f8645cc7a713c996c50c08ceafb372e",
+  "count": 475,
+  "created_at": "2026-12-03T01:48:57.958699+00:00",
+  "head": "6f949bc98cea76e2d5aee654c36e9186a0c43edbb1def2031b42bf2eb5b0a3ef",
+  "last_issue": "26139",
+  "lottery": "dlt"
+}
